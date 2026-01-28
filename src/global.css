@@ -1,0 +1,30 @@
+:root {
+    --mainFont: "Noto Sans", sans-serif;
+    --bgColor: #F5F5FA;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--bgColor);
+    font-family: var(--mainFont);
+    font-size: 16px;
+}
+
+input, button {
+    font-family: var(--mainFont);
+}
+
+button{
+    cursor: pointer;
+    transition: filter 0.2s;
+    
+}
+
+button:hover{
+    filter: brightness(0.9);
+}
