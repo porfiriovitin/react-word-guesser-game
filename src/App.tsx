@@ -20,7 +20,11 @@ function App() {
   const attemptsMargin = 3;
 
   function handleRestartGame() {
-    alert("Reiniciar o jogo");
+    const isConfirmed = window.confirm("Você tem certeza?")
+
+    if(isConfirmed){
+      startGame()
+    }
   }
 
   function startGame() {
