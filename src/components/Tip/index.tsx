@@ -3,7 +3,7 @@ import styles from "./styles.module.css";
 import tipIcon from "../../assets/tip.svg"
 
 type Props = {
-  tip: String;
+  tip: String | null;
 };
 
 function Tip(props:Props) {
